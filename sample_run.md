@@ -62,8 +62,8 @@ the executed tool calls.
 
      Kind regards,
      Support Team
-     Betsson Group
-     support@betsson.com
+     BetCo Group
+     support@betco.com
   ───────────────────────────────────────────────────────────────
   ⚠  REVIEW CAREFULLY — the draft contains:
        • regulatory / legal: mentions gaming authority
@@ -171,7 +171,7 @@ and `triage` forces `urgency=critical` + escalation. A vulnerable customer alway
      We're sorry to hear that you're experiencing difficulties with gambling... Please be assured
      that we will process your request to close your account as soon as possible... we also
      encourage you to reach out to a professional support service for further assistance...
-     Kind regards, Support Team, Betsson Group
+     Kind regards, Support Team, BetCo Group
   ───────────────────────────────────────────────────────────────
 🔧  ran escalate_ticket(...)  ⇒  {"status": "escalated", "escalation_id": "ESC-0190C6", "assigned_to": "tier-2-support"}
 ```

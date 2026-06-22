@@ -323,7 +323,7 @@ python run.py --auto     # unattended: auto-approve every reply (fast batch run)
 The code is grouped into focused modules, each with one clear job:
 
 ```
-betsson/
+ai-email-triage-assistant/
 ├── graph.py            CORE — the LangGraph pipeline (all 9 nodes + assembly)
 ├── schemas.py          Data models (Pydantic) + the TriageState definition
 ├── text_analysis.py    Reads the email TEXT: rule-based Classifier + spaCy entities

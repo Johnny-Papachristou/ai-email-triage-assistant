@@ -88,8 +88,8 @@ def llm(temperature: float = 0.0):
 # "[Your Company Name]" or "[insert phone number]". The exact sign-off the
 # model must use is fixed here, so every reply ends the same professional way.
 # ---------------------------------------------------------------------------
-COMPANY_NAME  = "Betsson Group"
-SUPPORT_EMAIL = "support@betsson.com"
+COMPANY_NAME  = "BetCo Group"
+SUPPORT_EMAIL = "support@betco.com"
 SIGN_OFF = f"Kind regards,\nSupport Team\n{COMPANY_NAME}\n{SUPPORT_EMAIL}"
 
 
