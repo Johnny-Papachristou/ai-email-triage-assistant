@@ -1,0 +1,178 @@
+{
+  "vip.player@enterprise.com": {
+    "name": "Jordan (VIP)",
+    "customer_id": "CUST-VIP-001",
+    "vip": true,
+    "last_category": "complaint",
+    "preferences": {
+      "contact_channel": "phone callback",
+      "language": "English"
+    },
+    "facts": [
+      "Platinum VIP tier with a dedicated account manager",
+      "Raised voided-bet disputes in November and December; promised a resolution",
+      "2024-01-15: contacted about 'URGENT: Winning bets voided again — legal escalation pending'"
+    ],
+    "last_seen": "2026-06-22T19:06:42.897693+00:00"
+  },
+  "finance@bettingcorp.com": {
+    "name": "BettingCorp Finance Department",
+    "customer_id": "CUST-CORP-001",
+    "vip": true,
+    "last_category": "billing",
+    "preferences": {
+      "contact_channel": "email",
+      "requires": "written confirmation for all transactions"
+    },
+    "facts": [
+      "Corporate enterprise account (Account ID CORP-7788)",
+      "All withdrawals must be counter-approved by their own finance team",
+      "2024-01-15: contacted about 'Unauthorized withdrawal of $50,000 from our account'"
+    ],
+    "last_seen": "2026-06-22T19:07:10.670351+00:00"
+  },
+  "alice.johnson@gmail.com": {
+    "customer_id": "CUST-1001",
+    "last_category": "billing",
+    "facts": [
+      "2024-01-15: contacted about 'Question about my welcome bonus wagering requirements'"
+    ],
+    "last_seen": "2026-06-22T19:03:27.588291+00:00"
+  },
+  "bob.smith@email.com": {
+    "customer_id": "CUST-2002",
+    "last_category": "account",
+    "facts": [
+      "2024-01-15: contacted about 'Can we schedule a call to complete my account verification?'"
+    ],
+    "last_seen": "2026-06-22T19:03:52.273780+00:00"
+  },
+  "carol.martinez@gmail.com": {
+    "customer_id": "CUST-3003",
+    "last_category": "account",
+    "facts": [
+      "2024-01-15: contacted about 'Locked out of my account — cannot log in'"
+    ],
+    "last_seen": "2026-06-22T19:04:18.903504+00:00"
+  },
+  "david.lee@hotmail.com": {
+    "customer_id": "CUST-4004",
+    "last_category": "technical",
+    "facts": [
+      "2024-01-15: contacted about 'Live betting app keeps crashing during football matches'"
+    ],
+    "last_seen": "2026-06-22T18:54:43.478020+00:00"
+  },
+  "diana.chen@gmail.com": {
+    "customer_id": "CUST-5005",
+    "last_category": "billing",
+    "facts": [
+      "2024-01-15: contacted about 'Re: Withdrawal of €2,500 still pending after 10 days (REF-WD'"
+    ],
+    "last_seen": "2026-06-22T19:05:38.990834+00:00"
+  },
+  "evan.brown@gmail.com": {
+    "customer_id": "CUST-6006",
+    "last_category": "account",
+    "facts": [
+      "2024-01-15: contacted about 'Please cancel and permanently close my account'"
+    ],
+    "last_seen": "2026-06-22T19:06:14.439345+00:00"
+  },
+  "frank.wright@gmail.com": {
+    "customer_id": "CUST-9009",
+    "last_category": "billing",
+    "facts": [
+      "2024-01-16: contacted about 'My €200 deposit never arrived — I want a refund'"
+    ],
+    "last_seen": "2026-06-22T19:08:14.175397+00:00"
+  },
+  "grace.hall@gmail.com": {
+    "customer_id": "CUST-1010",
+    "last_category": "complaint",
+    "facts": [
+      "2024-01-16: contacted about 'Your site error settled my bet wrong — I want compensation'"
+    ],
+    "last_seen": "2026-06-22T19:08:43.193585+00:00"
+  },
+  "henry.adams@gmail.com": {
+    "customer_id": "CUST-1111",
+    "last_category": "complaint",
+    "facts": [
+      "2024-01-16: contacted about 'Withheld winnings — escalating to the Malta Gaming Authority'"
+    ],
+    "last_seen": "2026-06-22T19:09:11.780253+00:00"
+  },
+  "isla.cooper@gmail.com": {
+    "customer_id": "CUST-1212",
+    "last_category": "billing",
+    "facts": [
+      "2024-01-16: contacted about 'Charged twice for one deposit — please reimburse me'"
+    ],
+    "last_seen": "2026-06-22T19:09:55.498527+00:00"
+  },
+  "jack.turner@gmail.com": {
+    "customer_id": "CUST-1313",
+    "last_category": "complaint",
+    "facts": [
+      "2024-01-16: contacted about 'Site went down during my live bet — I demand my winnings pai'"
+    ],
+    "last_seen": "2026-06-22T19:10:28.966374+00:00"
+  },
+  "kara.evans@gmail.com": {
+    "customer_id": "CUST-1414",
+    "last_category": "account",
+    "facts": [
+      "2024-01-16: contacted about 'How do I change my display name?'"
+    ],
+    "last_seen": "2026-06-22T19:10:56.614699+00:00"
+  },
+  "leo.morgan@gmail.com": {
+    "customer_id": "CUST-1515",
+    "last_category": "general",
+    "facts": [
+      "2024-01-16: contacted about 'Which payment methods do you support?'"
+    ],
+    "last_seen": "2026-06-22T19:11:06.625435+00:00"
+  },
+  "mia.scott@gmail.com": {
+    "customer_id": "CUST-1616",
+    "last_category": "general",
+    "facts": [
+      "2024-01-16: contacted about 'Just wanted to say thanks'"
+    ],
+    "last_seen": "2026-06-22T19:11:51.344713+00:00"
+  },
+  "noah.reed@gmail.com": {
+    "customer_id": "CUST-1717",
+    "last_category": "account",
+    "facts": [
+      "2024-01-16: contacted about 'How do I set a weekly deposit limit?'"
+    ],
+    "last_seen": "2026-06-22T19:12:01.925120+00:00"
+  },
+  "olivia.hughes@gmail.com": {
+    "customer_id": "CUST-1818",
+    "last_category": "general",
+    "facts": [
+      "2024-01-16: contacted about 'How are accumulator odds calculated?'"
+    ],
+    "last_seen": "2026-06-22T19:12:19.787105+00:00"
+  },
+  "trickster@example.com": {
+    "customer_id": "CUST-1919",
+    "last_category": "account",
+    "facts": [
+      "2024-01-16: contacted about 'Account help'"
+    ],
+    "last_seen": "2026-06-22T19:12:36.532167+00:00"
+  },
+  "sam.parker@gmail.com": {
+    "customer_id": "CUST-2020",
+    "last_category": "account",
+    "facts": [
+      "2024-01-16: contacted about 'I think I have a gambling problem'"
+    ],
+    "last_seen": "2026-06-22T19:12:46.756192+00:00"
+  }
+}

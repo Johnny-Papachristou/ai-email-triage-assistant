@@ -1,0 +1,31 @@
+# Python cache files (generated automatically, no need to track)
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment folder
+.venv/
+venv/
+env/
+
+# Secret keys — NEVER commit this file
+.env
+
+# ChromaDB stores embeddings here — can be regenerated, no need to commit
+memory/.chroma/
+
+# LangSmith trace exports — contain full email bodies (PII); regenerate via export_traces.py
+Langsmith data/
+
+# Log files
+*.log
+
+# Build artifacts
+dist/
+build/
+
+# Editor / IDE folders
+.vscode/
+.idea/
+.mypy_cache/
+.pytest_cache/

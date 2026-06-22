@@ -1,0 +1,30 @@
+# Core LLM framework — LangGraph runs the state machine
+langgraph>=0.2
+langchain-core>=0.2
+
+# Local LLM via Ollama (no API key, no quota, runs on your machine)
+langchain-ollama>=0.2
+
+# Vector database — stores past email cases so we can find similar ones
+chromadb>=0.5
+
+# Data validation — makes sure our email objects have the right shape
+pydantic>=2.0
+
+# NLP — extracts named entities (money, orgs, dates) from email text.
+# After installing, download the small English model:
+#   python -m spacy download en_core_web_sm
+spacy>=3.7
+
+# Loads secrets from the .env file into environment variables
+python-dotenv>=1.0
+
+# Optional: LangSmith traces every LLM call so you can debug in a UI
+langsmith
+
+# Pretty, colour-coded terminal tables (primary); tabulate is the plain fallback
+rich
+tabulate
+
+# Data analysis — summarises exported LangSmith traces (traces.py analyze)
+pandas
